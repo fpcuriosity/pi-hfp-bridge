@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# SwiftPM build output + built app bundle
+mac/mac-hfp/.build/
+mac/mac-hfp/mac-hfp.app/
+*.xcodeproj
+.swiftpm/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Local debug/scratch
+/tmp/
+*.log
